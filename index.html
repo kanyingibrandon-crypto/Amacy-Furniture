@@ -18,7 +18,9 @@ h2{color:#6A0DAD;text-align:center;}
 border-radius:10px;cursor:wait;}
     input[type="submit"]:hover{background-color:#4b0082;}
 .Gallery{background-color:#f8f3ff;border:2px solid #6a0dad;margin:20px;padding:20px;clear:both;}
-
+.left{float:left;margin:10px;}
+    .right{float:right;margin:10px;}
+    .left{float:left;margin:10px;}
 
     
 </head>
@@ -61,13 +63,19 @@ border-radius:10px;cursor:wait;}
       <div class="Gallery">
         <center>
 <h5>Our Gallery</h5>
-<img src="chair.jpg" width=250 height=250 border=1 alt=chair>
+          <div class="right">
+<img src="chair.jpg" class="left" width=250 height=250 border=1 alt=chair>
      <p><i>Classic comfort with a modern touch</p>  
-          <img src="bean.jpg" width=200 height=200 border=1 alt="bean bag">
+          </div>
+          <div class="left">
+          <img src="bean.jpg" class="right" width=200 height=200 border=1 alt="bean bag">
           <p>Soft,Cozy and perfect for relaxing</p>
-          <img src="wood.png" width=200 height=200 border=1 alt="sofa">
+          </div>
+          <div class="left">
+          <img src="wood.png" class="left" width=200 height=200 border=1 alt="sofa">
           <p>Stylish, Wooden and aesthetically pleasing</i> </p>
         </center>
+      </div>
 
 
 
